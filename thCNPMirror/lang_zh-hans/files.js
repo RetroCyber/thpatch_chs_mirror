@@ -1971,7 +1971,7 @@
 	"th128/face/face02/ename.png": 2995498489,
 	"th128/face/face03/ename.png": 851760859,
 	"th128/face/face04/ename.png": 980348656,
-	"th128/front/front00.png": 2958445870,
+	"th128/front/front00.png": 3767832694,
 	"th128/front/logo/logo_a1_1.png": 768309420,
 	"th128/front/logo/logo_a1_2.png": 1686173989,
 	"th128/front/logo/logo_a1_3.png": 1638541877,
