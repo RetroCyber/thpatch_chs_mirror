@@ -1434,7 +1434,7 @@
 	"th11/st06_01c.msg.jdiff": 3339882527,
 	"th11/st07_00a.msg.jdiff": 746255127,
 	"th11/st07_00b.msg.jdiff": 1224294652,
-	"th11/st07_00c.msg.jdiff": 3297232987,
+	"th11/st07_00c.msg.jdiff": 746924238,
 	"th11/st07_01a.msg.jdiff": 1766407460,
 	"th11/st07_01b.msg.jdiff": 2720272438,
 	"th11/st07_01c.msg.jdiff": 3207751093,
